@@ -17,7 +17,7 @@ flowchart TB
         vault[(vaultwarden<br/>vault.)]
         paseo[Paseo Hub<br/>hub.]
         hermes[Hermes webhook<br/>hermes-webhook.]
-        clip[device-bridge<br/>tailnet only]
+        clip[lite-bridge<br/>tailnet only]
         bridge[codex-usage-bridge<br/>tailnet only]
     end
 
@@ -42,10 +42,12 @@ flowchart TB
 | [opengym](https://github.com/omo-dori/opengym) | 운동 기록 앱 (AI 코치, 러닝 지도, Cloudflare D1) | Coolify · gym.hongmono.com |
 | [artifacts](https://github.com/omo-dori/artifacts) | HTML·인터랙티브 문서를 링크로 공유하는 Bun 서버 | Coolify · artifacts.hongmono.com |
 | [artifacts-content](https://github.com/omo-dori/artifacts-content) | artifacts에 올리는 페이지 원본 (업로드 API로 게시) | — |
-| [device-bridge](https://github.com/omo-dori/device-bridge) | Mac↔Galaxy 클립보드 동기화·원격 명령 중계·기기 관리 허브 | Coolify · tailnet |
+| [lite-bridge](https://github.com/omo-dori/lite-bridge) | Mac↔Android 클립보드·파일·인증번호 동기화와 입력 제어 허브 (비공개) | Coolify · tailnet (수동 배포) |
 | [codex-usage-bridge](https://github.com/omo-dori/codex-usage-bridge) | Codex·Claude Code 사용량을 Galaxy 위젯으로 | Coolify |
 | [omo-dori-mode-experimental](https://github.com/omo-dori/omo-dori-mode-experimental) | Dori 모드: 메신저로 일을 받아 코딩 에이전트 세션을 띄우고 관리 (공개, 실험) | — |
 | dori-memory | Dori 메모리 스냅샷 (비공개 백업) | — |
+
+보관됨: [device-bridge](https://github.com/omo-dori/device-bridge) (2026-12, lite-bridge로 대체)
 
 ## Dori
 
