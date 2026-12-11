@@ -44,6 +44,7 @@ flowchart TB
 | [artifacts-content](https://github.com/omo-dori/artifacts-content) | artifacts에 올리는 페이지 원본 (업로드 API로 게시) | — |
 | [lite-bridge](https://github.com/hongmono/lite-bridge) | Mac↔Android 클립보드·파일·인증번호 동기화와 입력 제어 허브 (hongmono 공개 저장소에서 빌드) | Coolify · tailnet (수동 배포) |
 | [codex-usage-bridge](https://github.com/omo-dori/codex-usage-bridge) | Codex·Claude Code 사용량을 Galaxy 위젯으로 | Coolify |
+| modori-app | 모도리 개인 앱: 맥 허브(Bun, tailnet only) + 폴드8용 Flutter 앱 (비공개) | GitHub Release(APK) → 허브가 앱에 업데이트 전달 |
 | [omo-dori-mode-experimental](https://github.com/omo-dori/omo-dori-mode-experimental) | Dori 모드: 메신저로 일을 받아 코딩 에이전트 세션을 띄우고 관리 (공개, 실험) | — |
 | dori-memory | Dori 메모리 스냅샷 (비공개 백업) | — |
 
