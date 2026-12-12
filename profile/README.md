@@ -19,7 +19,7 @@ flowchart TB
         hermes[Hermes webhook<br/>hermes-webhook.]
         clip[lite-bridge<br/>tailnet only]
         bridge[codex-usage-bridge<br/>tailnet only]
-        macroutes[홈 맥으로 넘김 (tailnet)<br/>modori. kakao. t3. home. studio.]
+        macroutes[홈 맥으로 넘김 (tailnet)<br/>modori. kakao. home. studio.]
     end
 
     subgraph home [Home LAN]
