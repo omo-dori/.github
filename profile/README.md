@@ -19,6 +19,7 @@ flowchart TB
         hermes[Hermes webhook<br/>hermes-webhook.]
         clip[lite-bridge<br/>tailnet only]
         bridge[codex-usage-bridge<br/>tailnet only]
+        macroutes[홈 맥으로 넘김 (tailnet)<br/>modori. kakao. t3. home. studio.]
     end
 
     subgraph home [Home LAN]
@@ -26,7 +27,7 @@ flowchart TB
         n8n[n8n<br/>n8n.]
     end
 
-    proxy --> opengym & artifacts & vault & paseo & hermes
+    proxy --> opengym & artifacts & vault & paseo & hermes & macroutes
     artifacts ~~~ clip
     vault ~~~ bridge
     oci -. WireGuard .-> home
